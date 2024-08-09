@@ -7,9 +7,7 @@ All you have to do is download the plugin, add the folder to your project (your 
 
 ![Godot Code Upgrader Plugin](https://cdn-images-1.medium.com/max/1024/1*mXPooJbM-trGbVaONnI76A.png)
 
-Okay, you might not be convinced that this works, so let’s put it to the test by converting one of the very first games I made in Godot 3 to Godot 4 — using only the plugin.
-
-All you have to do is install the plugin, activate it, and paste in the code that you want to convert. Easy enough, right? Okay, you might not be convinced that this works, so let’s put it to the test by converting one of the very first 2D projects that I made in Godot 3 to Godot 4 — using only the plugin!
+Okay, you might not be convinced that this works, so let’s put it to the test by converting one of the very first games I made in Godot 3 to Godot 4 — using only the plugin!
 
 When I started learning, I came across this YouTube video that showed me how to make a simple farming system. It’s not the best looking and I never even completed the tutorial (wow, another unfinished project), but it made younger me feel like I had the power to make **Stardew Valley 2.0**. 😎
 
